@@ -1,7 +1,10 @@
 # UASK-proje
 Tarlalarda ekinlere günlük durum/ihtiyaç analizi yapan sabit kanat.
 
+Pseudocode:
+
 BAŞLA 
+
 
 Hava durumu verisini ve ekimden geçen gün sayısını al 
 
@@ -29,5 +32,6 @@ Kullanıcıya analiz raporu sun ve otomatik sulama/gübreleme sistemlerine "AÇ"
 
 DEĞİLSE: 
 Kullanıcıya analiz raporu sun ve otomatik sistemlere "BEKLE" komutu gönder 
+
 
 BİTİR
